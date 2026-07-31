@@ -1,0 +1,4 @@
+gigachat>=0.1.39
+python-dotenv>=1.0.1
+pydantic>=2.8
+rich>=13.7
