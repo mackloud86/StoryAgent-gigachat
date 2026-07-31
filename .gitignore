@@ -1,0 +1,13 @@
+venv/
+.venv/
+
+__pycache__/
+*.pyc
+
+.idea/
+
+.env
+
+story_output.txt
+
+*.log
